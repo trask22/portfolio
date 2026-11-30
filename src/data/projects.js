@@ -1,138 +1,243 @@
 const projects = {
 
-  robo1: {
-    title: "Robo Project 1",
+  robotWrist: {
+    title: "3 DoF Wrist / End Effector",
     category: "Robotics",
     year: "2026",
-    status: "Complete",
+    status: "In Progress",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Design and development of a three degree of freedom robotic wrist and end effector system for manipulation applications.",
+
     technical:
-      "Technical details.",
+      "Technical details coming soon.",
+
     results:
-      "Results.",
+      "Results coming soon.",
+
     lessons:
-      "Lessons learned."
+      "Lessons learned coming soon.",
+
+    media: []
   },
 
-  robo2: {
-    title: "Robo Project 2",
+  chainDriveArm: {
+    title: "3 DoF Chain Drive",
     category: "Robotics",
     year: "2026",
-    status: "Complete",
+    status: "In Progress",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Development of a chain driven robotic arm subsystem intended for high torque transmission and compact packaging.",
+
     technical:
-      "Technical details.",
+      "Technical details coming soon.",
+
     results:
-      "Results.",
+      "Results coming soon.",
+
     lessons:
-      "Lessons learned."
+      "Lessons learned coming soon.",
+
+    media: []
   },
 
-  robo3: {
-    title: "Robo Project 3",
+  mazeRobot: {
+    title: "Maze Solving Robot",
     category: "Robotics",
-    year: "2026",
+    year: "2025",
     status: "Complete",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Autonomous robot capable of navigating and solving maze environments.",
+
     technical:
-      "Technical details.",
+      "Technical details coming soon.",
+
     results:
-      "Results.",
+      "Results coming soon.",
+
     lessons:
-      "Lessons learned."
+      "Lessons learned coming soon.",
+
+    media: []
   },
 
-  control1: {
-    title: "Control Project 1",
+  autonomousRoverArm: {
+    title: "Autonomous Rover Arm",
     category: "Controls",
     year: "2026",
-    status: "Complete",
+    status: "In Progress",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Control system development for a robotic rover arm platform.",
+
     technical:
-      "Technical details.",
+      "Technical details coming soon.",
+
     results:
-      "Results.",
+      "Results coming soon.",
+
     lessons:
-      "Lessons learned."
+      "Lessons learned coming soon.",
+
+    media: []
   },
 
-  control2: {
-    title: "Control Project 2",
+  signalsProject: {
+    title: "Signals Design Project",
     category: "Controls",
-    year: "2026",
-    status: "Complete",
+    year: "Future",
+    status: "Planned",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Future controls and signals project placeholder.",
+
     technical:
-      "Technical details.",
+      "Future project placeholder.",
+
     results:
-      "Results.",
+      "Future project placeholder.",
+
     lessons:
-      "Lessons learned."
+      "Future project placeholder.",
+
+    media: []
   },
 
-  control3: {
-    title: "Control Project 3",
+  compEnggWork: {
+    title: "Computer Engineering Coursework",
     category: "Controls",
-    year: "2026",
-    status: "Complete",
+    year: "Future",
+    status: "Planned",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Future computer engineering coursework showcase.",
+
     technical:
-      "Technical details.",
+      "Future project placeholder.",
+
     results:
-      "Results.",
+      "Future project placeholder.",
+
     lessons:
-      "Lessons learned."
+      "Future project placeholder.",
+
+    media: []
   },
 
-  design1: {
-    title: "Design Project 1",
+  capstoneDesign: {
+    title: "Capstone Design Project",
     category: "Design",
     year: "2026",
-    status: "Complete",
+    status: "In Progress",
+
+    tileImage:
+      "/portfolio/media/capstone/hero.png",
+
     overview:
-      "Placeholder overview.",
+      "Senior engineering capstone project focused on developing an accessible cabinet mechanism that lowers stored items from upper cabinets to an accessible countertop height.",
+
     technical:
-      "Technical details.",
+      "The project combines mechanical design, kinematic analysis, prototyping, CAD development, and physical testing to evaluate candidate cabinet lowering mechanisms.",
+
     results:
-      "Results.",
+      "Prototype development and design evaluation are ongoing.",
+
     lessons:
-      "Lessons learned."
+      "System-level engineering design, trade studies, prototyping, and multidisciplinary teamwork.",
+
+    media: []
   },
 
-  design2: {
-    title: "Design Project 2",
+  design3Project: {
+    title: "Design 3 Project",
     category: "Design",
-    year: "2026",
-    status: "Complete",
+    year: "Future",
+    status: "Planned",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Future design project placeholder.",
+
     technical:
-      "Technical details.",
+      "Future project placeholder.",
+
     results:
-      "Results.",
+      "Future project placeholder.",
+
     lessons:
-      "Lessons learned."
+      "Future project placeholder.",
+
+    media: []
   },
 
-  design3: {
-    title: "Design Project 3",
+  machineDesign: {
+    title: "Machine Design Project",
     category: "Design",
-    year: "2026",
-    status: "Complete",
+    year: "Future",
+    status: "Planned",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
     overview:
-      "Placeholder overview.",
+      "Future machine design project placeholder.",
+
     technical:
-      "Technical details.",
+      "Future project placeholder.",
+
     results:
-      "Results.",
+      "Future project placeholder.",
+
     lessons:
-      "Lessons learned."
+      "Future project placeholder.",
+
+    media: []
+  },
+
+  design2Project: {
+    title: "Design 2 Project",
+    category: "Design",
+    year: "Future",
+    status: "Planned",
+
+    tileImage:
+      "/portfolio/media/placeholder.png",
+
+    overview:
+      "Future design project placeholder.",
+
+    technical:
+      "Future project placeholder.",
+
+    results:
+      "Future project placeholder.",
+
+    lessons:
+      "Future project placeholder.",
+
+    media: []
   }
 
 };

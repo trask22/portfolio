@@ -1,4 +1,7 @@
 import ProjectPage from "./ProjectPage";
+import AboutPage from "./AboutPage";
+
+import CapstoneProject from "./projects/CapstoneProject";
 
 import projects from "../data/projects";
 import clubs from "../data/clubs";
@@ -10,6 +13,20 @@ function RightPanel({
 }) {
 
   if (selectedProject) {
+
+    if (selectedProject === "capstoneDesign") {
+      return (
+        <div className="right-panel">
+
+          <CapstoneProject
+            setSelectedProject={
+              setSelectedProject
+            }
+          />
+
+        </div>
+      );
+    }
 
     const project =
       projects[selectedProject] ||
@@ -37,6 +54,8 @@ function RightPanel({
 
           lessons={project.lessons}
 
+          media={project.media || []}
+
           setSelectedProject={
             setSelectedProject
           }
@@ -53,50 +72,86 @@ function RightPanel({
     <div className="right-panel">
 
       {currentView === "about" && (
-        <>
-          <h1>About</h1>
-
-          <br />
-
-          <p>
-            This will become the About page.
-          </p>
-        </>
+        <AboutPage />
       )}
 
       {currentView === "projects" && (
         <>
-          <h1>Projects</h1>
+
+          <h1>Project Archive</h1>
 
           <br />
 
           <p>
-            Select a project from the directory.
+            Select a project from the
+            project browser to view
+            technical details, media,
+            design decisions, results,
+            and lessons learned.
           </p>
+
+          <br />
+
+          <p>
+            The portfolio is organized
+            into Robotics, Controls,
+            and Design categories.
+          </p>
+
         </>
       )}
 
       {currentView === "clubs" && (
         <>
-          <h1>UoG Club Work</h1>
+
+          <h1>Club Work Archive</h1>
 
           <br />
 
           <p>
-            Select a project from the directory.
+            Select a project from the
+            club browser to explore
+            work completed through
+            UGRT and ESW.
           </p>
+
+          <br />
+
+          <p>
+            These projects highlight
+            multidisciplinary engineering,
+            teamwork, design, automation,
+            leadership, and technical
+            development.
+          </p>
+
         </>
       )}
 
       {currentView === "gallery" && (
         <>
+
           <h1>Gallery</h1>
 
           <br />
 
           <p>
-            Gallery coming soon.
+            This section will showcase
+            project photos, CAD renders,
+            robot demonstrations,
+            prototypes, fabrication,
+            testing, and development
+            media.
           </p>
+
+          <br />
+
+          <p>
+            Content will be organized
+            by project and engineering
+            discipline.
+          </p>
+
         </>
       )}
 

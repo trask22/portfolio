@@ -15,43 +15,92 @@ function LeftPanel({
 }) {
 
   const navigateTo = (view) => {
+
     setSelectedProject(null);
+
     setActiveDirectory(null);
 
     setSelectedCategory(null);
+
     setSelectedClubCategory(null);
 
     setCurrentView(view);
 
     setMenuOpen(false);
+
   };
 
   return (
     <>
-      <button
-        className="menu-toggle"
-        onClick={() => {
 
-          if (menuOpen) {
+      {!menuOpen && (
 
-            setMenuOpen(false);
+        <div
+          className="identity-card"
+        >
 
-            setActiveDirectory(null);
+          <div
+            className="identity-top"
+          >
 
-            setSelectedCategory(null);
+            <div
+              className="identity-info"
+            >
 
-            setSelectedClubCategory(null);
+              <h1>
+                Aidan Trask
+              </h1>
 
-          } else {
+              <p>
+                Mechanical Eng. Student
+              </p>
 
-            setMenuOpen(true);
+              <p>
+                University of Guelph
+              </p>
 
-          }
+            </div>
 
-        }}
-      >
-        AT
-      </button>
+            <div
+              className="identity-divider"
+            />
+
+            <div
+              className="identity-disciplines"
+            >
+
+              <span>
+                Robotics
+              </span>
+
+              <span>
+                Controls
+              </span>
+
+              <span>
+                Design
+              </span>
+
+            </div>
+
+          </div>
+
+          <button
+            className="projects-menu-button"
+            onClick={() => {
+
+              setMenuOpen(true);
+
+            }}
+          >
+
+            ▶ Projects Menu
+
+          </button>
+
+        </div>
+
+      )}
 
       {menuOpen && (
 
@@ -62,12 +111,16 @@ function LeftPanel({
             <div className="overlay-header">
 
               <div className="overlay-headshot">
+
                 Headshot
+
               </div>
 
               <div className="overlay-info">
 
-                <h1>Aidan Trask</h1>
+                <h1>
+                  Aidan Trask
+                </h1>
 
                 <p>
                   Mechanical Engineering Student
@@ -158,8 +211,10 @@ function LeftPanel({
         </div>
 
       )}
+
     </>
   );
+
 }
 
 export default LeftPanel;

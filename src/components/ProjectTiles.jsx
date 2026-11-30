@@ -28,7 +28,35 @@ function ProjectTiles({
     setActiveDirectory(null);
   };
 
+  const renderTiles = (projectList) =>
+    projectList.map(
+      ([id, project]) => (
+
+        <button
+          key={id}
+          className="project-tile"
+          onClick={() =>
+            openProject(id)
+          }
+        >
+
+          <img
+            src={project.tileImage}
+            alt={project.title}
+            className="tile-image"
+          />
+
+          <div className="tile-title">
+            {project.title}
+          </div>
+
+        </button>
+
+      )
+    );
+
   return (
+
     <div className="tiles-panel">
 
       <h2 id="robotics-section">
@@ -36,31 +64,9 @@ function ProjectTiles({
       </h2>
 
       <div className="tile-grid">
-
-        {roboticsProjects.map(
-          ([id, project]) => (
-
-            <button
-              key={id}
-              className="project-tile"
-              onClick={() =>
-                openProject(id)
-              }
-            >
-
-              <div className="tile-image">
-                Image
-              </div>
-
-              <div className="tile-title">
-                {project.title}
-              </div>
-
-            </button>
-
-          )
+        {renderTiles(
+          roboticsProjects
         )}
-
       </div>
 
       <h2
@@ -73,31 +79,9 @@ function ProjectTiles({
       </h2>
 
       <div className="tile-grid">
-
-        {controlsProjects.map(
-          ([id, project]) => (
-
-            <button
-              key={id}
-              className="project-tile"
-              onClick={() =>
-                openProject(id)
-              }
-            >
-
-              <div className="tile-image">
-                Image
-              </div>
-
-              <div className="tile-title">
-                {project.title}
-              </div>
-
-            </button>
-
-          )
+        {renderTiles(
+          controlsProjects
         )}
-
       </div>
 
       <h2
@@ -110,34 +94,13 @@ function ProjectTiles({
       </h2>
 
       <div className="tile-grid">
-
-        {designProjects.map(
-          ([id, project]) => (
-
-            <button
-              key={id}
-              className="project-tile"
-              onClick={() =>
-                openProject(id)
-              }
-            >
-
-              <div className="tile-image">
-                Image
-              </div>
-
-              <div className="tile-title">
-                {project.title}
-              </div>
-
-            </button>
-
-          )
+        {renderTiles(
+          designProjects
         )}
-
       </div>
 
     </div>
+
   );
 }
 

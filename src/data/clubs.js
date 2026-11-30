@@ -1,147 +1,78 @@
 const clubs = {
 
-  uog1: {
-
-    title: "UGRT Project 1",
-
+  mechanicalLead: {
+    title: "UGRT Mechanical Lead",
     category: "UGRT",
-
     year: "2026",
-
-    status: "Complete",
-
+    status: "Current",
     overview:
-      "Placeholder overview for UGRT Project 1.",
-
+      "Mechanical Lead position within the University of Guelph Robotics Team.",
     technical:
-      "Technical implementation details for UGRT Project 1.",
-
+      "Technical contributions coming soon.",
     results:
-      "Results for UGRT Project 1.",
-
+      "Results coming soon.",
     lessons:
-      "Lessons learned for UGRT Project 1."
-
+      "Lessons learned coming soon."
   },
 
-  uog2: {
-
-    title: "UGRT Project 2",
-
+  circ2026: {
+    title: "CIRC 2026",
     category: "UGRT",
-
     year: "2026",
-
-    status: "Complete",
-
+    status: "Current",
     overview:
-      "Placeholder overview for UGRT Project 2.",
-
+      "Canadian International Rover Challenge project work and competition preparation.",
     technical:
-      "Technical implementation details for UGRT Project 2.",
-
+      "Technical contributions coming soon.",
     results:
-      "Results for UGRT Project 2.",
-
+      "Results coming soon.",
     lessons:
-      "Lessons learned for UGRT Project 2."
-
+      "Lessons learned coming soon."
   },
 
-  uog3: {
-
-    title: "UGRT Project 3",
-
-    category: "UGRT",
-
-    year: "2026",
-
-    status: "Complete",
-
-    overview:
-      "Placeholder overview for UGRT Project 3.",
-
-    technical:
-      "Technical implementation details for UGRT Project 3.",
-
-    results:
-      "Results for UGRT Project 3.",
-
-    lessons:
-      "Lessons learned for UGRT Project 3."
-
-  },
-
-  esw1: {
-
-    title: "ESW Project 1",
-
+  engagementLead: {
+    title: "ESW Engagement Lead",
     category: "ESW",
-
     year: "2026",
-
-    status: "Complete",
-
+    status: "Current",
     overview:
-      "Placeholder overview for ESW Project 1.",
-
+      "Engagement and outreach leadership activities within Engineers for a Sustainable World.",
     technical:
-      "Technical implementation details for ESW Project 1.",
-
+      "Project details coming soon.",
     results:
-      "Results for ESW Project 1.",
-
+      "Results coming soon.",
     lessons:
-      "Lessons learned for ESW Project 1."
-
+      "Lessons learned coming soon."
   },
 
-  esw2: {
-
-    title: "ESW Project 2",
-
+  feedTheFuture: {
+    title: "Feed the Future Project",
     category: "ESW",
-
-    year: "2026",
-
-    status: "Complete",
-
+    year: "Future",
+    status: "Planned",
     overview:
-      "Placeholder overview for ESW Project 2.",
-
+      "Future sustainability project placeholder.",
     technical:
-      "Technical implementation details for ESW Project 2.",
-
+      "Future project placeholder.",
     results:
-      "Results for ESW Project 2.",
-
+      "Future project placeholder.",
     lessons:
-      "Lessons learned for ESW Project 2."
-
+      "Future project placeholder."
   },
 
-  esw3: {
-
-    title: "ESW Project 3",
-
+  gryphsGarden: {
+    title: "Gryph's Garden Project",
     category: "ESW",
-
-    year: "2026",
-
-    status: "Complete",
-
+    year: "Future",
+    status: "Planned",
     overview:
-      "Placeholder overview for ESW Project 3.",
-
+      "Future sustainability project placeholder.",
     technical:
-      "Technical implementation details for ESW Project 3.",
-
+      "Future project placeholder.",
     results:
-      "Results for ESW Project 3.",
-
+      "Future project placeholder.",
     lessons:
-      "Lessons learned for ESW Project 3."
-
+      "Future project placeholder."
   }
 
 };
