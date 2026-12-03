@@ -1,48 +1,17 @@
-function CapstoneProject({
-  setSelectedProject
-}) {
+import ProjectPageTemplate from
+  "../project-template/ProjectPageTemplate";
+
+function CapstoneProject() {
 
   return (
 
-    <div className="project-page">
-
-      <div className="case-study-header">
-
-        <div className="case-study-info">
-
-          <h1>
-            Accessible Cabinet System
-          </h1>
-
-          <div className="case-study-meta">
-
-            <span>
-              <strong>Category:</strong> Design
-            </span>
-
-            <span>|</span>
-
-            <span>
-              <strong>Status:</strong> Complete
-            </span>
-
-            <span>|</span>
-
-            <span>
-              <strong>Year:</strong> 2026
-            </span>
-
-          </div>
-
-        </div>
-
-        <img
-          src="/portfolio/media/capstone/hero.png"
-          alt="Project Tile"
-          className="case-study-tile"
-        />
-
-      </div>
+    <ProjectPageTemplate
+      title="Accessible Cabinet System"
+      category="Design"
+      status="Complete"
+      year="2026"
+      tileImage="/portfolio/media/capstone/hero.png"
+    >
 
       <img
         src="/portfolio/media/capstone/hero.png"
@@ -415,7 +384,7 @@ function CapstoneProject({
 
       </section>
 
-    </div>
+    </ProjectPageTemplate>
 
   );
 
