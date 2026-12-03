@@ -1,0 +1,220 @@
+/* =========================
+   CAPSTONE HERO AND GIF
+========================= */
+
+.capstone-hero {
+
+  width: 100%;
+
+  max-width: 1200px;
+
+  display: block;
+
+  margin-top: 220px;
+
+  margin-bottom: 2rem;
+
+  border: 1px solid #163861;
+}
+
+.capstone-hero {
+  width: 100%;
+
+  border: 1px solid #163861;
+
+  margin-bottom: 2rem;
+}
+
+.capstone-gif {
+  width: 100%;
+
+  max-width: 900px;
+
+  display: block;
+
+  margin: 1rem auto;
+
+  border: 1px solid #163861;
+}
+
+
+/* =========================
+   TECHNICAL GALLERY / DERIVATION IMAGE STYLES
+========================= */
+
+.tech-gallery {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(250px, 1fr)
+    );
+
+  gap: 1rem;
+
+  margin-top: 2rem;
+}
+
+.derivation-block {
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.derivation-image-frame {
+
+  height: 300px;
+
+  border: 1px solid #163861;
+
+  border-radius: 6px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  overflow: hidden;
+
+  background: rgba(
+    10,
+    25,
+    45,
+    0.2
+  );
+}
+
+.tech-image {
+
+  max-width: 100%;
+
+  max-height: 100%;
+
+  width: auto;
+
+  height: auto;
+
+  display: block;
+
+  border: none;
+
+  border-radius: 0;
+
+  transition: 0.2s;
+}
+
+.tech-image:hover {
+
+  border-color: #60a5fa;
+}
+
+
+/* =========================
+   TECHNICAL FEATURE LAYOUT
+========================= */
+
+.technical-feature-layout {
+
+  display: grid;
+
+  grid-template-columns: 3fr 2fr;
+
+  gap: 2rem;
+
+  margin-top: 1rem;
+
+  margin-bottom: 2rem;
+}
+
+.technical-left {
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.technical-right {
+
+  display: flex;
+
+  align-items: stretch;
+}
+
+.technical-inline-image {
+
+  width: 100%;
+
+  margin-top: 1rem;
+
+  border: 1px solid #163861;
+}
+
+.technical-side-image {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  border: 1px solid #163861;
+}
+
+
+/* =========================
+   DERIVATION AND MOTION STUDY
+========================= */
+
+.derivation-layout {
+
+  display: grid;
+
+  grid-template-columns: 2fr 0.75fr;
+
+  gap: 1rem;
+
+  margin-top: 1rem;
+
+  margin-bottom: 1rem;
+}
+
+.derivation-block {
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.derivation-image-frame {
+
+  height: 280px;
+
+  border: 1px solid #163861;
+
+  border-radius: 6px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.motion-study-block {
+
+  margin-top: 1.5rem;
+}
+
+.motion-study-image {
+
+  width: 100%;
+
+  border: 1px solid #163861;
+}
+

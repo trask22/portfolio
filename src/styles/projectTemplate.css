@@ -1,0 +1,505 @@
+/* =========================
+   PROJECT PAGE / PLACEHOLDER PAGES
+========================= */
+
+.back-button{
+
+  margin-bottom:2rem;
+
+  background:none;
+
+  color:#60a5fa;
+
+  border:1px solid #60a5fa;
+
+  padding:0.75rem 1rem;
+
+  cursor:pointer;
+}
+
+.back-button:hover{
+
+  background:rgba(96,165,250,0.12);
+}
+.placeholder-box{
+
+  height:250px;
+
+  border:2px dashed #60a5fa;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  color:#94a3b8;
+
+  margin-bottom:1rem;
+}
+
+.project-page {
+
+  width: 100%;
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+}
+
+.project-header {
+  margin-bottom: 2rem;
+}
+
+.project-header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.project-meta {
+  display: flex;
+  gap: 0.75rem;
+  color: #7a8ca5;
+  font-size: 0.9rem;
+}
+
+.hero-placeholder {
+  height: 250px;
+
+  margin-bottom: 2rem;
+
+  border: 1px solid #163861;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: rgba(
+    10,
+    25,
+    45,
+    0.4
+  );
+
+  color: #5d738f;
+}
+
+.project-section {
+  margin-bottom: 2.5rem;
+}
+
+.project-section h2 {
+  margin-bottom: 1rem;
+}
+
+.placeholder-box {
+  min-height: 150px;
+
+  border: 1px solid #163861;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #5d738f;
+
+  background: rgba(
+    10,
+    25,
+    45,
+    0.4
+  );
+}
+/* ==========================================
+
+
+/* =========================
+   MEDIA SUPPORT
+========================= */
+
+.media-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.media-item {
+  width: 100%;
+
+  border: 1px solid #163861;
+
+  border-radius: 6px;
+
+  overflow: hidden;
+}
+
+img.media-item {
+  display: block;
+}
+
+video.media-item {
+  display: block;
+}
+
+.pdf-viewer {
+  width: 100%;
+
+  height: 800px;
+
+  border: 1px solid #163861;
+
+  background: white;
+}
+
+
+/* =========================
+   CONTRIBUTIONS
+========================= */
+
+.contributions-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(280px, 1fr)
+    );
+
+  gap: 0.5rem;
+
+  margin-top: 1rem;
+}
+
+.contribution-card {
+
+  padding: 0.85rem 1rem;
+
+  min-height: 60px;
+
+  border: 1px solid #163861;
+
+  background: rgba(
+    10,
+    25,
+    45,
+    0.25
+  );
+
+  color: #dbe4ee;
+
+  font-weight: 600;
+
+  border-radius: 6px;
+
+  text-align: center;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.contribution-card:hover {
+
+  border-color: #60a5fa;
+
+  background: rgba(
+    96,
+    165,
+    250,
+    0.12
+  );
+}
+
+
+/* =========================
+   RESOURCES
+========================= */
+
+.resources-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(250px, 1fr)
+    );
+
+  gap: 1.5rem;
+
+  margin-top: 2rem;
+}
+
+.resource-card {
+
+  display: block;
+
+  text-decoration: none;
+
+  border: 1px solid #163861;
+
+  border-radius: 6px;
+
+  overflow: hidden;
+
+  transition: 0.2s;
+
+  background: rgba(
+    10,
+    25,
+    45,
+    0.4
+  );
+}
+
+.resource-card:hover {
+
+  border-color: #60a5fa;
+
+  transform: translateY(-3px);
+}
+
+.resource-preview {
+
+  width: 100%;
+
+  height: 320px;
+
+  object-fit: contain;
+
+  display: block;
+
+  background: #07152d;
+}
+
+.resource-title {
+
+  padding: 1rem;
+
+  text-align: center;
+
+  color: white;
+
+  font-weight: 600;
+}
+
+
+/* =========================
+   CASE STUDY HEADER AND PAGE BORDER
+========================= */
+
+.case-study-header {
+
+  position: fixed;
+
+  top: 18px;
+
+  left: 448px;
+
+  right: 40px;
+
+  height: 205px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 1.5rem 2rem;
+
+  border: 1px solid #60a5fa;
+
+  background: #1e293b;
+
+  z-index: 100;
+}
+
+.case-study-info {
+
+  flex: 1;
+
+  min-width: 0;
+
+  padding-right: 2rem;
+}
+
+.case-study-meta {
+
+  display: flex;
+
+  gap: 1rem;
+
+  flex-wrap: wrap;
+
+  font-size: clamp(
+    1rem,
+    1vw,
+    1.2rem
+  );
+}
+
+.case-study-tile {
+
+  width: 140px;
+
+  height: 140px;
+
+  object-fit: cover;
+
+  flex-shrink: 0;
+
+  border: 1px solid #60a5fa;
+}
+.project-page {
+
+  border-top: 4px solid #60a5fa;
+}
+
+
+/* =========================
+   OVERVIEW
+========================= */
+
+.overview-layout {
+
+  display: flex;
+
+  gap: 2rem;
+
+  align-items: flex-start;
+
+  margin-top: 1rem;
+}
+
+.overview-text {
+
+  flex: 3;
+
+  padding: 1rem 1.5rem 1rem 1.5rem;
+}
+
+.overview-media {
+
+  flex: 1;
+
+  max-width: 300px;
+}
+
+.overview-gif {
+
+  width: 100%;
+
+  display: block;
+
+  border: 1px solid #163861;
+}
+
+
+/* =========================
+   DEVELOPMENT AND RESULTS GALLERIES
+========================= */
+
+.development-stack {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1rem;
+
+  margin-top: 1rem;
+}
+
+.development-image {
+
+  width: 100%;
+
+  display: block;
+
+  border: 1px solid #163861;
+}
+
+.results-gallery {
+
+  display: grid;
+
+  grid-template-columns: 5.5fr 1fr;
+
+  gap: 0.75rem;
+
+  margin-top: 1rem;
+
+  margin-bottom: 1rem;
+}
+
+.results-image {
+
+  width: 100%;
+
+  display: block;
+
+  border: 1px solid #163861;
+}
+
+
+/* =========================
+   REUSABLE MEDIA LAYOUTS — PHASE 7.4
+========================= */
+
+.project-media-frame {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid #163861;
+  box-sizing: border-box;
+}
+
+.project-media-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  margin: 1rem 0;
+}
+
+.project-media-grid > *,
+.project-feature-layout > * {
+  min-width: 0;
+}
+
+.project-hero-grid {
+  margin-top: 220px;
+  margin-bottom: 2rem;
+}
+
+.project-feature-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2rem;
+  align-items: start;
+  margin: 1rem 0 2rem;
+}
+
+.project-feature-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+/* Only new generic layouts stack at smaller viewport widths. */
+@media (max-width: 900px) {
+  .project-media-grid,
+  .project-feature-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

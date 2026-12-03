@@ -1,5 +1,11 @@
-import ProjectPageTemplate from
-  "../project-template/ProjectPageTemplate";
+import ProjectPageTemplate from "../project-template/ProjectPageTemplate";
+import ProjectSection from "../project-template/ProjectSection";
+import TextMediaSplit from "../project-template/TextMediaSplit";
+import MediaFrame from "../project-template/MediaFrame";
+import MediaGrid from "../project-template/MediaGrid";
+import FeatureLayout from "../project-template/FeatureLayout";
+import ContributionGrid from "../project-template/ContributionGrid";
+import ResourceGrid from "../project-template/ResourceGrid";
 
 function CapstoneProject() {
 
@@ -13,7 +19,7 @@ function CapstoneProject() {
       tileImage="/portfolio/media/capstone/hero.png"
     >
 
-      <img
+      <MediaFrame
         src="/portfolio/media/capstone/hero.png"
         alt="Accessible Cabinet System Hero"
         className="capstone-hero"
@@ -21,105 +27,79 @@ function CapstoneProject() {
 
       {/* OVERVIEW */}
 
-      <section className="project-section">
+      <ProjectSection title="Overview">
 
-        <h2>Overview</h2>
-
-        <div className="overview-layout">
-
-          <div className="overview-text">
-
-            <p>
-              The Accessible Cabinet System was my
-              fourth-year capstone design project
-              focused on improving accessibility
-              for individuals with mobility
-              limitations. Existing cabinet
-              lowering solutions are often
-              expensive, difficult to retrofit,
-              and inaccessible to many users.
-            </p>
-
-            <br />
-
-            <p>
-              Our team developed a cabinet
-              insert that lowers stored contents
-              from standard upper cabinets to
-              countertop height using a custom
-              linkage mechanism, winch system,
-              and electronic control architecture.
-              The design progressed through
-              multiple iterations before
-              culminating in a proof-of-concept
-              prototype that demonstrated the
-              desired motion while remaining
-              compatible with common cabinet
-              dimensions and affordability
-              requirements.
-            </p>
-
-          </div>
-
-          <div className="overview-media">
-
-            <img
+        <TextMediaSplit
+          media={
+            <MediaFrame
               src="/portfolio/media/capstone/deployment.gif"
               alt="Deployment Animation"
               className="overview-gif"
             />
+          }
+        >
 
-          </div>
+          <p>
+            The Accessible Cabinet System was my
+            fourth-year capstone design project
+            focused on improving accessibility
+            for individuals with mobility
+            limitations. Existing cabinet
+            lowering solutions are often
+            expensive, difficult to retrofit,
+            and inaccessible to many users.
+          </p>
 
-        </div>
+          <br />
 
-      </section>
+          <p>
+            Our team developed a cabinet
+            insert that lowers stored contents
+            from standard upper cabinets to
+            countertop height using a custom
+            linkage mechanism, winch system,
+            and electronic control architecture.
+            The design progressed through
+            multiple iterations before
+            culminating in a proof-of-concept
+            prototype that demonstrated the
+            desired motion while remaining
+            compatible with common cabinet
+            dimensions and affordability
+            requirements.
+          </p>
+
+        </TextMediaSplit>
+
+      </ProjectSection>
 
       {/* CONTRIBUTIONS */}
 
-      <section className="project-section">
+      <ProjectSection title="My Contributions">
 
-        <h2>My Contributions</h2>
+        <ContributionGrid
+          contributions={[
+            "Project Concept Development",
+            "Design Iteration & Evaluation",
+            "Motion Study Development",
+            "MATLAB Analysis Tools",
+            "Mechanism Analysis & Validation",
+            "Prototype Development & Testing"
+          ]}
+        />
 
-        <div className="contributions-grid">
-
-          <div className="contribution-card">
-            Project Concept Development
-          </div>
-
-          <div className="contribution-card">
-            Design Iteration & Evaluation
-          </div>
-
-          <div className="contribution-card">
-            Motion Study Development
-          </div>
-
-          <div className="contribution-card">
-            MATLAB Analysis Tools
-          </div>
-
-          <div className="contribution-card">
-            Mechanism Analysis & Validation
-          </div>
-
-          <div className="contribution-card">
-            Prototype Development & Testing
-          </div>
-
-        </div>
-
-      </section>
+      </ProjectSection>
 
       {/* TECHNICAL DETAILS */}
 
-<section className="project-section">
+<ProjectSection title="Technical Details">
 
-  <h2>Technical Details</h2>
-
-  <div className="technical-feature-layout">
-
-    <div className="technical-left">
+  <FeatureLayout
+    className="technical-feature-layout"
+    leftClassName="technical-left"
+    rightClassName="technical-right"
+    left={
+      <>
 
       <p>
         The final design uses a pair of
@@ -134,25 +114,26 @@ function CapstoneProject() {
         motorized winch.
       </p>
 
-      <img
+      <MediaFrame
         src="/portfolio/media/capstone/cad-1.1.png"
         alt="Motor Winch Assembly"
         className="technical-inline-image"
       />
 
-    </div>
+    </>
+    }
+    right={
+      <>
 
-    <div className="technical-right">
-
-      <img
+      <MediaFrame
         src="/portfolio/media/capstone/cad-1.2.png"
         alt="Motor Winch Exploded View"
         className="technical-side-image"
       />
       
-    </div>
-
-  </div>
+    </>
+    }
+  />
 
   <p>
     To support design decisions, I
@@ -170,13 +151,13 @@ function CapstoneProject() {
     prototyping.
   </p>
 
-<div className="derivation-layout">
+<MediaGrid className="derivation-layout">
 
   <div className="derivation-block">
 
     <div className="derivation-image-frame">
 
-      <img
+      <MediaFrame
         src="/portfolio/media/capstone/derivation.png"
         alt="Derivation"
         className="tech-image"
@@ -190,7 +171,7 @@ function CapstoneProject() {
 
     <div className="derivation-image-frame">
 
-      <img
+      <MediaFrame
         src="/portfolio/media/capstone/matlab.png"
         alt="MATLAB"
         className="tech-image"
@@ -200,7 +181,7 @@ function CapstoneProject() {
 
   </div>
 
-</div>
+</MediaGrid>
 
   <p>
     The motion study generated
@@ -215,7 +196,7 @@ function CapstoneProject() {
 
   <div className="motion-study-block">
 
-    <img
+    <MediaFrame
       src="/portfolio/media/capstone/motion-study.png"
       alt="Motion Study"
       className="motion-study-image"
@@ -223,13 +204,11 @@ function CapstoneProject() {
 
   </div>
 
-</section>
+</ProjectSection>
 
       {/* DEVELOPMENT */}
 
-      <section className="project-section">
-
-        <h2>Final Design Development</h2>
+      <ProjectSection title="Final Design Development">
 
         <p>
           The final prototype combined
@@ -241,30 +220,28 @@ function CapstoneProject() {
           proof-of-concept system.
         </p>
 
-<div className="development-stack">
+<MediaGrid className="development-stack">
 
-  <img
+  <MediaFrame
     src="/portfolio/media/capstone/cad-2.png"
     alt="Final CAD Development"
     className="development-image"
   />
 
-  <img
+  <MediaFrame
     src="/portfolio/media/capstone/pcb.png"
     alt="PCB Design"
     className="development-image"
   />
 
-</div>
+</MediaGrid>
 
-      </section>
+      </ProjectSection>
 
 
       {/* RESULTS */}
 
-<section className="project-section">
-
-  <h2>Results</h2>
+<ProjectSection title="Results">
 
   <p>
     The project successfully progressed
@@ -287,21 +264,21 @@ function CapstoneProject() {
     through the design process.
   </p>
 
-  <div className="results-gallery">
+  <MediaGrid className="results-gallery">
 
-    <img
+    <MediaFrame
       src="/portfolio/media/capstone/prototype-1.png"
       alt="Prototype Position 1"
       className="results-image"
     />
 
-    <img
+    <MediaFrame
       src="/portfolio/media/capstone/prototype-2.png"
       alt="Prototype Position 2"
       className="results-image"
     />
 
-  </div>
+  </MediaGrid>
 
   <p>
     The project was completed within scope
@@ -313,76 +290,33 @@ function CapstoneProject() {
     accessibility solutions.
   </p>
 
-</section>
+</ProjectSection>
 
       {/* RESOURCES */}
 
-      <section className="project-section">
+      <ProjectSection title="Resources">
 
-        <h2>Resources</h2>
+        <ResourceGrid
+          resources={[
+            {
+              title: "Project Poster",
+              href: "/portfolio/media/capstone/poster.pdf",
+              preview: "/portfolio/media/capstone/poster.png"
+            },
+            {
+              title: "Final Report",
+              href: "/portfolio/media/capstone/report.pdf",
+              preview: "/portfolio/media/capstone/report.png"
+            },
+            {
+              title: "Demonstration Video",
+              href: "/portfolio/media/capstone/demo.mp4",
+              preview: "/portfolio/media/capstone/deployment.gif"
+            }
+          ]}
+        />
 
-        <div className="resources-grid">
-
-          <a
-            href="/portfolio/media/capstone/poster.pdf"
-            target="_blank"
-            rel="noreferrer"
-            className="resource-card"
-          >
-
-            <img
-              src="/portfolio/media/capstone/poster.png"
-              alt="Project Poster"
-              className="resource-preview"
-            />
-
-            <div className="resource-title">
-              Project Poster
-            </div>
-
-          </a>
-
-          <a
-            href="/portfolio/media/capstone/report.pdf"
-            target="_blank"
-            rel="noreferrer"
-            className="resource-card"
-          >
-
-            <img
-              src="/portfolio/media/capstone/report.png"
-              alt="Final Report"
-              className="resource-preview"
-            />
-
-            <div className="resource-title">
-              Final Report
-            </div>
-
-          </a>
-
-          <a
-            href="/portfolio/media/capstone/demo.mp4"
-            target="_blank"
-            rel="noreferrer"
-            className="resource-card"
-          >
-
-            <img
-              src="/portfolio/media/capstone/deployment.gif"
-              alt="Demonstration Video"
-              className="resource-preview"
-            />
-
-            <div className="resource-title">
-              Demonstration Video
-            </div>
-
-          </a>
-
-        </div>
-
-      </section>
+      </ProjectSection>
 
     </ProjectPageTemplate>
 
