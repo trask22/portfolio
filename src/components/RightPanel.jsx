@@ -2,6 +2,7 @@ import ProjectPage from "./ProjectPage";
 import AboutPage from "./AboutPage";
 
 import CapstoneProject from "./projects/CapstoneProject";
+import RobotWristProject from "./projects/RobotWristProject";
 
 import projects from "../data/projects";
 import clubs from "../data/clubs";
@@ -24,6 +25,14 @@ function RightPanel({
             }
           />
 
+        </div>
+      );
+    }
+
+    if (selectedProject === "robotWrist") {
+      return (
+        <div className="right-panel">
+          <RobotWristProject />
         </div>
       );
     }

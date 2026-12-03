@@ -4,7 +4,7 @@ const projects = {
     title: "3 DoF Wrist / End Effector",
     category: "Robotics",
     year: "2026",
-    status: "In Progress",
+    status: "Complete",
 
     tileImage:
       "/portfolio/media/placeholder.png",

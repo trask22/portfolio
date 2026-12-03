@@ -368,37 +368,50 @@ video.media-item {
 ========================= */
 
 .overview-layout {
-
-  display: flex;
-
-  gap: 2rem;
-
-  align-items: flex-start;
-
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
   margin-top: 1rem;
+  container-type: inline-size;
 }
 
 .overview-text {
-
-  flex: 3;
-
-  padding: 1rem 1.5rem 1rem 1.5rem;
+  min-width: 0;
+  padding: 0;
+  font-size: 1rem;
+  font-size: clamp(1rem, 2.5cqi, 1.875rem);
+  line-height: 1.4;
+  overflow-wrap: break-word;
 }
 
 .overview-media {
-
-  flex: 1;
-
-  max-width: 300px;
+  min-width: 0;
+  width: 100%;
+  max-width: none;
 }
 
 .overview-gif {
-
   width: 100%;
-
+  height: auto;
   display: block;
-
   border: 1px solid #163861;
+}
+
+@media (max-width: 650px) {
+  .overview-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .overview-text {
+    font-size: 1rem;
+  }
+
+  .overview-media {
+    max-width: 300px;
+    margin-inline: auto;
+  }
 }
 
 

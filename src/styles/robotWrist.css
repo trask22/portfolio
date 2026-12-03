@@ -1,0 +1,69 @@
+/* Wrist-specific layout refinements. The approved shared overview, hero,
+   navigation and capstone styles are not modified. */
+.robot-wrist-details {
+  container-type: inline-size;
+}
+
+.robot-wrist-details .wrist-copy {
+  font-size: 1rem;
+  font-size: clamp(1rem, 1.75cqi, 1.3125rem);
+  line-height: 1.4;
+  margin: 1rem 0;
+  overflow-wrap: break-word;
+}
+
+.robot-wrist-details .wrist-end-effector {
+  align-items: stretch;
+}
+
+.robot-wrist-details .wrist-end-effector > :first-child {
+  justify-content: space-between;
+}
+
+.robot-wrist-details .wrist-end-effector .wrist-copy {
+  margin-top: 0;
+}
+
+.robot-wrist-details .wrist-media-pending {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 0.75rem;
+  background: #101a2c;
+  color: #94a3b8;
+  border-style: dashed;
+}
+
+.robot-wrist-details .resources-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.robot-wrist-details .resource-preview {
+  height: auto;
+  aspect-ratio: 3 / 4;
+}
+
+.robot-wrist-details .resource-card-pending {
+  cursor: default;
+}
+
+.robot-wrist-details .resource-card-pending:hover {
+  transform: none;
+  border-color: #163861;
+}
+
+.robot-wrist-details .resource-preview-pending {
+  display: grid;
+  place-items: center;
+  color: #94a3b8;
+  text-align: center;
+  padding: 0.75rem;
+}
+
+@media (max-width: 650px) {
+  .robot-wrist-details .resources-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
