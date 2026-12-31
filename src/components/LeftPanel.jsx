@@ -11,23 +11,27 @@ function LeftPanel({
   setActiveDirectory,
 
   setSelectedCategory,
-  setSelectedClubCategory
+  setSelectedClubCategory,
+  
+  closeMenu
 }) {
 
   const navigateTo = (view) => {
+    closeMenu(() => {
+      setSelectedProject(null);
+      setActiveDirectory(null);
+      setSelectedCategory(null);
+      setSelectedClubCategory(null);
+      setCurrentView(view);
+    });
+  };
 
-    setSelectedProject(null);
-
-    setActiveDirectory(null);
-
-    setSelectedCategory(null);
-
-    setSelectedClubCategory(null);
-
-    setCurrentView(view);
-
-    setMenuOpen(false);
-
+  const closeNavigation = () => {
+    closeMenu(() => {
+      setActiveDirectory(null);
+      setSelectedCategory(null);
+      setSelectedClubCategory(null);
+    });
   };
 
   return (
@@ -37,6 +41,7 @@ function LeftPanel({
 
         <div
           className="identity-card"
+          inert={menuOpen}
         >
 
           <div
@@ -85,17 +90,17 @@ function LeftPanel({
 
           </div>
 
-          <button
+         <button
             className="projects-menu-button"
-            onClick={() => {
-
-              setMenuOpen(true);
-
-            }}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen(true)}
           >
-
-            ▶ Projects Menu
-
+            <span className="menu-icon" aria-hidden="true">
+              <span />
+              <span />
+              <span />
+            </span>
+            <span>Menu</span>
           </button>
 
         </div>
@@ -104,9 +109,23 @@ function LeftPanel({
 
       {menuOpen && (
 
-        <div className="navigation-overlay">
+        <div
+          className="navigation-overlay"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) {
+              closeNavigation();
+            }
+          }}
+        >
 
           <div className="overlay-panel">
+            <button
+              className="menu-close-button"
+              aria-label="Close navigation menu"
+              onClick={closeNavigation}
+            >
+              ×
+            </button>
 
             <div className="overlay-header">
 
@@ -161,16 +180,10 @@ function LeftPanel({
               </button>
 
               <button
+                aria-pressed={activeDirectory === "clubs"}
                 onClick={() => {
-
-                  setActiveDirectory(
-                    "clubs"
-                  );
-
-                  setSelectedClubCategory(
-                    "UGRT"
-                  );
-
+                  setActiveDirectory("clubs");
+                  setSelectedClubCategory("UGRT");
                 }}
               >
                 UoG Club Work →

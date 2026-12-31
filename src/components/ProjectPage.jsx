@@ -29,15 +29,6 @@ function ProjectPage({
       tileImage={tileImage}
     >
 
-      <button
-        className="back-button"
-        onClick={() =>
-          setSelectedProject(null)
-        }
-      >
-        ← Back
-      </button>
-
       <div className="hero-placeholder">
 
         Hero Image
