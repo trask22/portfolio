@@ -6,6 +6,14 @@ import RobotWristProject from "./projects/RobotWristProject";
 
 import projects from "../data/projects";
 import clubs from "../data/clubs";
+import ProjectHeader from "./project-template/ProjectHeader";
+
+const pageTitles = {
+  about: "About",
+  projects: "Project Archive",
+  clubs: "Club Work Archive",
+  gallery: "Gallery"
+};
 
 function RightPanel({
   currentView,
@@ -43,7 +51,7 @@ function RightPanel({
 
     return (
 
-      <div className="right-panel">
+      <div className="right-panel with-page-header">
 
         <ProjectPage
 
@@ -54,6 +62,8 @@ function RightPanel({
           year={project.year}
 
           status={project.status}
+
+          tileImage={project.tileImage}
 
           overview={project.overview}
 
@@ -78,7 +88,9 @@ function RightPanel({
 
   return (
 
-    <div className="right-panel">
+    <div className="right-panel with-page-header">
+
+      <ProjectHeader title={pageTitles[currentView]} />
 
       {currentView === "about" && (
         <AboutPage />
@@ -86,11 +98,6 @@ function RightPanel({
 
       {currentView === "projects" && (
         <>
-
-          <h1>Project Archive</h1>
-
-          <br />
-
           <p>
             Select a project from the
             project browser to view
@@ -112,11 +119,6 @@ function RightPanel({
 
       {currentView === "clubs" && (
         <>
-
-          <h1>Club Work Archive</h1>
-
-          <br />
-
           <p>
             Select a project from the
             club browser to explore
@@ -139,11 +141,6 @@ function RightPanel({
 
       {currentView === "gallery" && (
         <>
-
-          <h1>Gallery</h1>
-
-          <br />
-
           <p>
             This section will showcase
             project photos, CAD renders,

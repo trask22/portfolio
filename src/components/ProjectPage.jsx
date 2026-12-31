@@ -1,9 +1,12 @@
+import ProjectPageTemplate from "./project-template/ProjectPageTemplate";
+
 function ProjectPage({
 
   title,
   category,
   year,
   status,
+  tileImage,
 
   overview,
   technical,
@@ -18,7 +21,13 @@ function ProjectPage({
 
   return (
 
-    <div className="project-page">
+    <ProjectPageTemplate
+      title={title}
+      category={category}
+      year={year}
+      status={status}
+      tileImage={tileImage}
+    >
 
       <button
         className="back-button"
@@ -28,26 +37,6 @@ function ProjectPage({
       >
         ← Back
       </button>
-
-      <div className="project-header">
-
-        <h1>{title}</h1>
-
-        <div className="project-meta">
-
-          <span>{category}</span>
-
-          <span>•</span>
-
-          <span>{year}</span>
-
-          <span>•</span>
-
-          <span>{status}</span>
-
-        </div>
-
-      </div>
 
       <div className="hero-placeholder">
 
@@ -155,7 +144,7 @@ function ProjectPage({
 
       </section>
 
-    </div>
+    </ProjectPageTemplate>
 
   );
 

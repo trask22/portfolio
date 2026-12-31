@@ -759,3 +759,6 @@ body{
   );
 }
 
+.right-panel.with-page-header {
+  padding-top: 255px;
+}

@@ -5,49 +5,49 @@ function ProjectHeader({
   year,
   tileImage
 }) {
+  const hasMetadata = category || status || year;
 
   return (
-
     <div className="case-study-header">
 
       <div className="case-study-info">
 
-        <h1>
-          {title}
-        </h1>
+        <h1>{title}</h1>
 
-        <div className="case-study-meta">
+        {hasMetadata && (
+          <div className="case-study-meta">
 
-          <span>
-            <strong>Category:</strong> {category}
-          </span>
+            <span>
+              <strong>Category:</strong> {category}
+            </span>
 
-          <span>|</span>
+            <span>|</span>
 
-          <span>
-            <strong>Status:</strong> {status}
-          </span>
+            <span>
+              <strong>Status:</strong> {status}
+            </span>
 
-          <span>|</span>
+            <span>|</span>
 
-          <span>
-            <strong>Year:</strong> {year}
-          </span>
+            <span>
+              <strong>Year:</strong> {year}
+            </span>
 
-        </div>
+          </div>
+        )}
 
       </div>
 
-      <img
-        src={tileImage}
-        alt="Project Tile"
-        className="case-study-tile"
-      />
+      {tileImage && (
+        <img
+          src={tileImage}
+          alt="Project Tile"
+          className="case-study-tile"
+        />
+      )}
 
     </div>
-
   );
-
 }
 
 export default ProjectHeader;

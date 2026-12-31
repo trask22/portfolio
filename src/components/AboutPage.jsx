@@ -1,9 +1,7 @@
 function AboutPage() {
   return (
     <div className="content-page">
-
-      <h1>About</h1>
-
+      
       <section>
         <h2>Professional Summary</h2>
 
