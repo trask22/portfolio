@@ -10,6 +10,8 @@ import ClubTiles from "../components/ClubTiles";
 function Home() {
   const [menuOpen, setMenuOpen] =
     useState(false);
+  
+  const [menuClosing, setMenuClosing] = useState(false);
 
   const [currentView, setCurrentView] =
     useState("about");
@@ -27,6 +29,38 @@ function Home() {
     selectedClubCategory,
     setSelectedClubCategory
   ] = useState(null);
+
+  const closeMenu = (onClosed) => {
+  if (menuClosing) return;
+
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  const finishClosing = () => {
+    setMenuOpen(false);
+    setMenuClosing(false);
+    onClosed();
+  };
+
+  if (reduceMotion) {
+    finishClosing();
+    return;
+  }
+
+  setMenuClosing(true);
+
+  setTimeout(finishClosing, 220);
+};
+
+const openProject = (project) => {
+  closeMenu(() => {
+    setSelectedProject(project);
+    setActiveDirectory(null);
+    setSelectedCategory(null);
+    setSelectedClubCategory(null);
+  });
+};
 
   return (
     <div className="app-container">
@@ -51,6 +85,8 @@ function Home() {
         setSelectedClubCategory={
           setSelectedClubCategory
         }
+        
+        closeMenu={closeMenu}
       />
 
       {/* PROJECT DIRECTORY */}
@@ -63,19 +99,7 @@ function Home() {
             setSelectedCategory
           }
 
-          setSelectedProject={(project) => {
-
-            setSelectedProject(project);
-
-            setMenuOpen(false);
-
-            setActiveDirectory(null);
-
-            setSelectedCategory(null);
-
-            setSelectedClubCategory(null);
-
-          }}
+          setSelectedProject={openProject}
         />
 
       )}
@@ -86,19 +110,7 @@ function Home() {
         activeDirectory === "projects" && (
 
         <ProjectTiles
-          setSelectedProject={(project) => {
-
-            setSelectedProject(project);
-
-            setMenuOpen(false);
-
-            setActiveDirectory(null);
-
-            setSelectedCategory(null);
-
-            setSelectedClubCategory(null);
-
-          }}
+          setSelectedProject={openProject}
 
           setActiveDirectory={
             setActiveDirectory
@@ -117,19 +129,7 @@ function Home() {
             setSelectedClubCategory
           }
 
-          setSelectedProject={(project) => {
-
-            setSelectedProject(project);
-
-            setMenuOpen(false);
-
-            setActiveDirectory(null);
-
-            setSelectedCategory(null);
-
-            setSelectedClubCategory(null);
-
-          }}
+          setSelectedProject={openProject}
         />
 
       )}
@@ -140,19 +140,7 @@ function Home() {
         activeDirectory === "clubs" && (
 
         <ClubTiles
-          setSelectedProject={(project) => {
-
-            setSelectedProject(project);
-
-            setMenuOpen(false);
-
-            setActiveDirectory(null);
-
-            setSelectedCategory(null);
-
-            setSelectedClubCategory(null);
-
-          }}
+          setSelectedProject={openProject}
 
           setActiveDirectory={
             setActiveDirectory

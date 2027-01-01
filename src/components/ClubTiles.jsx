@@ -2,7 +2,6 @@ import clubs from "../data/clubs";
 
 function ClubTiles({
   setSelectedProject,
-  setActiveDirectory
 }) {
 
   const uogProjects =
@@ -19,7 +18,6 @@ function ClubTiles({
 
   const openProject = (id) => {
     setSelectedProject(id);
-    setActiveDirectory(null);
   };
 
   return (

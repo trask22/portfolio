@@ -2,7 +2,6 @@ import projects from "../data/projects";
 
 function ProjectTiles({
   setSelectedProject,
-  setActiveDirectory
 }) {
 
   const roboticsProjects =
@@ -23,9 +22,8 @@ function ProjectTiles({
         project.category === "Design"
     );
 
-  const openProject = (id) => {
+    const openProject = (id) => {
     setSelectedProject(id);
-    setActiveDirectory(null);
   };
 
   const renderTiles = (projectList) =>
